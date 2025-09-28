@@ -13,6 +13,7 @@ This wiki contains all the detailed guides and documentation for developing, dep
 | **🏠 Main Repository** | Project overview and quick start | [README](https://github.com/blogchik/GiftMakeBot) |
 | **🚀 Deployment Guide** | Complete multi-environment deployment | [Deployment Guide](Deployment-Guide) |
 | **🔧 Service Development** | Adding and managing services | [Service Development Guide](Service-Development-Guide) |
+| **⚙️ Environment Variables** | Complete configuration reference | [Environment Variables](Environment-Variables) |
 
 ## 📋 What You'll Find Here
 
@@ -29,6 +30,13 @@ This wiki contains all the detailed guides and documentation for developing, dep
 - **Architecture Patterns**: Best practices and design patterns
 - **Testing & Validation**: Unit and integration testing
 - **API Documentation**: Service integration and endpoints
+
+### ⚙️ [Environment Variables Guide](Environment-Variables)
+- **Configuration Reference**: Complete variable documentation
+- **Development vs Production**: Environment-specific settings
+- **Security Configuration**: Passwords, tokens, and certificates
+- **Troubleshooting**: Common configuration issues
+- **Best Practices**: Security and performance optimization
 
 ## 🏗️ Platform Architecture
 
@@ -74,6 +82,6 @@ This project is licensed under the Apache 2.0 License - see the [LICENSE](https:
 
 **Made with ❤️ by Jabborov Abduroziq**
 
-[🚀 Start Building](Deployment-Guide) • [🔧 Add Services](Service-Development-Guide) • [💬 Get Help](https://github.com/blogchik/GiftMakeBot/discussions)
+[🚀 Start Building](Deployment-Guide) • [🔧 Add Services](Service-Development-Guide) • [⚙️ Configure Environment](Environment-Variables) • [💬 Get Help](https://github.com/blogchik/GiftMakeBot/discussions)
 
 </div>
